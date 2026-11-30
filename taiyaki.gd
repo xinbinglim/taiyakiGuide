@@ -5,12 +5,11 @@ var speed = 200.0 #falling speed
 
 func _process(delta: float) -> void: #run on every frame
 	position.y += speed * delta #the taiyaki will keep falling down
-	if position.y > 1000: #according to the window size
-		queue_free() # delete itself
+	if position.y > 1200:
+		queue_free()
 
 func _on_body_entered(body: Node2D) -> void:
-	if body == CharacterBody2D:
-		get_parent().update_score()
-		queue_free()
+	get_parent().update_score()
+	queue_free()
 	
 	

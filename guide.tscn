@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://d4hhlgw678hg3"]
+[gd_scene load_steps=10 format=3 uid="uid://d4hhlgw678hg3"]
 
 [ext_resource type="Texture2D" uid="uid://cckn6kdb6lk7a" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/sky.Cd26rYaA.png" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://dqs5njpdmbxo7" path="res://main.gd" id="1_h2yge"]
@@ -8,9 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://b8qjhsshv2xvn" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/sign.png" id="6_272bh"]
 [ext_resource type="FontFile" uid="uid://c57oe0cxie43b" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/taiyaki.CytOCdWv.woff2" id="7_5vw27"]
 [ext_resource type="Texture2D" uid="uid://bhbhj42yrqx0s" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/logo.B-5x3nD4.png" id="8_5vw27"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_de3e4"]
-size = Vector2(2946, 76)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lquwl"]
 radius = 67.00003
@@ -46,13 +43,6 @@ offset_right = 382.0
 grow_horizontal = 2
 grow_vertical = 0
 texture = ExtResource("3_lquwl")
-
-[node name="StaticBody2D" type="StaticBody2D" parent="Grass"]
-position = Vector2(382, -476)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Grass/StaticBody2D"]
-position = Vector2(575, 606)
-shape = SubResource("RectangleShape2D_de3e4")
 
 [node name="Player" type="CharacterBody2D" parent="."]
 position = Vector2(566, 495)
