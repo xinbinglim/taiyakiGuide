@@ -9,7 +9,8 @@ func _process(delta: float) -> void: #run on every frame
 		queue_free() # delete itself
 
 func _on_body_entered(body: Node2D) -> void:
-	get_parent().update_score()
-	queue_free()
+	if body == CharacterBody2D:
+		get_parent().update_score()
+		queue_free()
 	
 	
