@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://cm0w4u1hav587"]
+[gd_scene load_steps=3 format=3 uid="uid://cm0w4u1hav587"]
 
 [ext_resource type="Script" uid="uid://b0275jeth8wvd" path="res://loading_screen.gd" id="1_mggpi"]
+[ext_resource type="FontFile" uid="uid://c57oe0cxie43b" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/taiyaki.CytOCdWv.woff2" id="2_htrc2"]
 
 [node name="LoadingScreen" type="Control"]
 layout_mode = 3
@@ -25,3 +26,5 @@ offset_right = 2.0
 offset_bottom = 13.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_htrc2")
+theme_override_font_sizes/font_size = 32

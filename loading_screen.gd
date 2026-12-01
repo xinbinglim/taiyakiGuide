@@ -7,7 +7,6 @@ var next_scene: String = "res://tamagotchi.tscn"
 func _ready() -> void:
 	ResourceLoader.load_threaded_request(next_scene, "")
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var progress = []
