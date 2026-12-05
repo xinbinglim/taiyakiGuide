@@ -1,0 +1,13 @@
+extends Area2D
+
+var speed = 200.0 #falling speed
+@onready var main_scene = get_parent() #get parent node - which is the main_scene
+
+func _process(delta: float) -> void: #run on every frame
+	position.y += speed * delta #the taiyaki will keep falling down
+	if position.y > 1200:
+		queue_free()
+
+func _on_body_entered(body: Node2D) -> void:
+	get_parent().booom()
+	queue_free()

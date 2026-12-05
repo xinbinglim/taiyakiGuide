@@ -1,7 +1,7 @@
 [gd_scene load_steps=10 format=3 uid="uid://d4hhlgw678hg3"]
 
 [ext_resource type="Texture2D" uid="uid://cckn6kdb6lk7a" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/sky.Cd26rYaA.png" id="1_0xm2m"]
-[ext_resource type="Script" uid="uid://dqs5njpdmbxo7" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Script" uid="uid://b6octpdupddc6" path="res://guide.gd" id="1_de3e4"]
 [ext_resource type="Script" uid="uid://btkv6j4ypbi4m" path="res://player.gd" id="3_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://xdap3h2loy2x" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/grass.png" id="3_lquwl"]
 [ext_resource type="Texture2D" uid="uid://orrjhdwgntk0" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/cat.png" id="5_7mycd"]
@@ -20,7 +20,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_h2yge")
+script = ExtResource("1_de3e4")
 
 [node name="Sky" type="TextureRect" parent="."]
 layout_mode = 1
