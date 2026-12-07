@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3 uid="uid://dtsxelkoobjli"]
+
+[ext_resource type="Script" uid="uid://byg08dmv6y1n0" path="res://daven.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bbm3eg1ohyvss" path="res://hedgehog.webp" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://c4rb4yqscwru8" path="res://main.gd" id="1_ybq6y"]
+[ext_resource type="Texture2D" uid="uid://cfxykkqs7r1a2" path="res://hero-bg.webp" id="2_1bvp3"]
+
+[node name="main" type="Node2D"]
+script = ExtResource("1_ybq6y")
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(582.99994, 296)
+scale = Vector2(0.85, 0.85)
+texture = ExtResource("2_1bvp3")
+
+[node name="Daven" type="CharacterBody2D" parent="."]
+position = Vector2(564, 574)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_0xm2m")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Daven"]
+texture = ExtResource("1_ig7tw")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Daven"]
+polygon = PackedVector2Array(195, 151, 198, 136, 168, 106, 181, 106, 194, 93, 192, 74, 158, 44, 180, 15, 175, -2, 131, -18, 146, -56, 131, -85, 89, -79, 74, -119, 49, -120, 17, -99, -3, -128, -25, -136, -44, -125, -60, -86, -103, -97, -124, -86, -133, -39, -173, -30, -183, -7, -157, 48, -193, 76, -195, 95, -163, 113, -193, 153)
+
+[node name="Timer" type="Timer" parent="."]
+autostart = true
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1071.0
+offset_top = 16.0
+offset_right = 1132.0
+offset_bottom = 39.0
+text = "Score: 0"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

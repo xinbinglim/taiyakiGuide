@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ceoy11a50xaij"
+path="res://.godot/imported/frying.mp3-f6aa9fcb72a422286e6bd9e6310ef413.mp3str"
+
+[deps]
+
+source_file="res://Taiyaki Assets/frying.mp3"
+dest_files=["res://.godot/imported/frying.mp3-f6aa9fcb72a422286e6bd9e6310ef413.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

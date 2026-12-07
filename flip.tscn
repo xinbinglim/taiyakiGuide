@@ -1,0 +1,89 @@
+[gd_scene load_steps=6 format=3 uid="uid://n7dqoad65wq7"]
+
+[ext_resource type="Script" uid="uid://jr5psqns507r" path="res://flip.gd" id="1_n05gb"]
+[ext_resource type="AudioStream" uid="uid://ceoy11a50xaij" path="res://Taiyaki Assets/frying.mp3" id="2_cjm4p"]
+[ext_resource type="Texture2D" uid="uid://c3wtkhm2d0n7h" path="res://Taiyaki Assets/bg-kitchen.png" id="2_vmjtw"]
+[ext_resource type="FontFile" uid="uid://c57oe0cxie43b" path="res://Taiyaki Assets/taiyaki.CytOCdWv.woff2" id="3_cjm4p"]
+[ext_resource type="Texture2D" uid="uid://cfiekxu8op1m4" path="res://Taiyaki Assets/taiyaki.png" id="4_h8i4v"]
+
+[node name="Flip" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n05gb")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_cjm4p")
+volume_db = -7.0
+autoplay = true
+
+[node name="bg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_vmjtw")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 449.99997
+offset_top = 528.0
+offset_right = 855.5879
+offset_bottom = 815.2917
+rotation = -1.5705501
+texture = ExtResource("4_h8i4v")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Bar" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 300.0
+offset_right = 976.0
+offset_bottom = 350.0
+
+[node name="zone" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -24.0
+offset_right = 20.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.42352942, 0.7529412, 0.4392157, 1)
+
+[node name="marker" type="ColorRect" parent="."]
+layout_mode = 0
+offset_top = 280.0
+offset_right = 10.0
+offset_bottom = 370.0
+color = Color(1, 0.2902208, 0.31115255, 1)
+
+[node name="info" type="Label" parent="."]
+custom_minimum_size = Vector2(1152, 60)
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.27685076, 0.15922484, 0.048570536, 1)
+theme_override_fonts/font = ExtResource("3_cjm4p")
+theme_override_font_sizes/font_size = 44
+text = "Press SPACE or click FLIP in the green zone!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Flip" type="Button" parent="."]
+layout_mode = 0
+offset_left = 476.0
+offset_top = 440.0
+offset_right = 676.0
+offset_bottom = 520.0
+theme_override_fonts/font = ExtResource("3_cjm4p")
+theme_override_font_sizes/font_size = 44
+text = "FLIP!"

@@ -11,12 +11,17 @@ config_version=5
 [application]
 
 config/name="Taiyaki"
-run/main_scene="uid://d4hhlgw678hg3"
+run/main_scene="uid://bcgveiasepulg"
 config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[autoload]
+
+Global="*res://global.gd"
 
 [display]
 
 window/stretch/mode="canvas_items"
+mouse_cursor/custom_image="uid://dlypislpvrro"
 
 [editor_plugins]
 

@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://cemq1j0eknuf3"]
 
 [ext_resource type="Script" uid="uid://buggeb730b5k6" path="res://taiyaki_eaten.gd" id="1_v2v0o"]
-[ext_resource type="Texture2D" uid="uid://bf6feowdn3hd1" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/taiyaki-eaten.png" id="2_v2v0o"]
+[ext_resource type="Texture2D" uid="uid://bf6feowdn3hd1" path="res://Taiyaki Assets/taiyaki-eaten.png" id="2_v2v0o"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tj7v3"]
 radius = 26.0

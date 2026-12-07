@@ -9,6 +9,7 @@ func _process(delta: float) -> void: #run on every frame
 		queue_free()
 
 func _on_body_entered(body: Node2D) -> void:
+	Global.sfx("res://Taiyaki Assets/Catch.wav")
 	get_parent().update_score()
 	queue_free()
 	

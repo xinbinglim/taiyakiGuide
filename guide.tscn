@@ -1,13 +1,13 @@
 [gd_scene load_steps=10 format=3 uid="uid://d4hhlgw678hg3"]
 
-[ext_resource type="Texture2D" uid="uid://cckn6kdb6lk7a" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/sky.Cd26rYaA.png" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://cckn6kdb6lk7a" path="res://Taiyaki Assets/sky.Cd26rYaA.png" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://b6octpdupddc6" path="res://guide.gd" id="1_de3e4"]
 [ext_resource type="Script" uid="uid://btkv6j4ypbi4m" path="res://player.gd" id="3_1bvp3"]
-[ext_resource type="Texture2D" uid="uid://xdap3h2loy2x" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/grass.png" id="3_lquwl"]
-[ext_resource type="Texture2D" uid="uid://orrjhdwgntk0" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/cat.png" id="5_7mycd"]
-[ext_resource type="Texture2D" uid="uid://b8qjhsshv2xvn" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/sign.png" id="6_272bh"]
-[ext_resource type="FontFile" uid="uid://c57oe0cxie43b" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/taiyaki.CytOCdWv.woff2" id="7_5vw27"]
-[ext_resource type="Texture2D" uid="uid://bhbhj42yrqx0s" path="res://Taiyaki Assets-20261124T073256Z-1-001/Taiyaki Assets/logo.B-5x3nD4.png" id="8_5vw27"]
+[ext_resource type="Texture2D" uid="uid://xdap3h2loy2x" path="res://Taiyaki Assets/grass.png" id="3_lquwl"]
+[ext_resource type="Texture2D" uid="uid://orrjhdwgntk0" path="res://Taiyaki Assets/cat.png" id="5_7mycd"]
+[ext_resource type="Texture2D" uid="uid://b8qjhsshv2xvn" path="res://Taiyaki Assets/sign.png" id="6_272bh"]
+[ext_resource type="FontFile" uid="uid://c57oe0cxie43b" path="res://Taiyaki Assets/taiyaki.CytOCdWv.woff2" id="7_5vw27"]
+[ext_resource type="Texture2D" uid="uid://bhbhj42yrqx0s" path="res://Taiyaki Assets/logo.B-5x3nD4.png" id="8_5vw27"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lquwl"]
 radius = 67.00003
@@ -111,5 +111,34 @@ grow_vertical = 0
 scale = Vector2(0.15, 0.15)
 pivot_offset = Vector2(1050, 610)
 texture = ExtResource("8_5vw27")
+
+[node name="TimeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 13.0
+offset_right = 53.0
+offset_bottom = 36.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.43137255)
+theme_override_fonts/font = ExtResource("7_5vw27")
+theme_override_font_sizes/font_size = 32
+text = "Time: 30s"
+
+[node name="Restart" type="Button" parent="."]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 0
+offset_left = 507.0
+offset_top = 281.0
+offset_right = 607.0
+offset_bottom = 321.0
+text = "Restart"
+
+[node name="ToPet" type="Button" parent="."]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 0
+offset_left = 507.0
+offset_top = 331.0
+offset_right = 607.0
+offset_bottom = 371.0
+text = "Visit Cat"
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
