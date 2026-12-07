@@ -1,5 +1,9 @@
 extends Node
 
+const SAVE_PATH = "user://save.cfg"
+var cat_name = ""
+var best_score = 0
+
 var MENU = "res://menu.tscn"
 var taiyaki = 0
 var music: AudioStreamPlayer
@@ -47,3 +51,21 @@ func sfx(path: String) -> void:
 	add_child(p)
 	p.finished.connect(p.queue_free)
 	p.play()
+
+func add_taiyaki(n: int) -> void:
+	taiyaki = max(taiyaki + n, 0)
+	save_game()
+
+func save_game() -> void:
+	var c = ConfigFile.new()
+	c.set_value("game", "taiyaki", taiyaki)
+	c.set_value("game", "best", best_score)
+	c.set_value("game", "cat_name", cat_name)
+	c.save(SAVE_PATH)
+
+func load_game() -> void:
+	var c = ConfigFile.new()
+	if c.load(SAVE_PATH) == OK:
+		taiyaki = c.get_value("game", "taiyaki", 0)
+		best_score = c.get_value("game", "best", 0)
+		cat_name = c.get_value("game", "cat_name", "")

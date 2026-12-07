@@ -5,6 +5,8 @@ var happiness = 50
 var food_scene = preload("res://fish.tscn")
 
 func _ready() -> void:
+	$Name.text = Global.cat_name
+	$Name.text_changed.connect(func(t): Global.cat_name = t; Global.save_game())
 	$Back.pressed.connect(func(): Global.go("res://guide.tscn"))
 	refresh()
 

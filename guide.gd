@@ -32,11 +32,14 @@ func booom():
 func game_over():
 	playing = false
 	$Timer.stop()
-	$TimeLabel.text = "Time's up!"
+	if score > Global.best_score:
+		Global.best_score = score
+	$TimeLabel.text = "Time's up! Best: " + str(Global.best_score)
 	$Scoreboard/Score.text = "Total: " + str(score)
 	Global.taiyaki += score
 	$Restart.show()
 	$ToPet.show()
+	
 	
 func _on_timer_timeout() -> void:
 	var t = taiyaki_scene.instantiate() if randi_range(0, 1) == 0 else eaten_scene.instantiate()
