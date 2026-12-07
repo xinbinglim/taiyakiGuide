@@ -12,3 +12,6 @@ Credit:
 - Art: Most Of the art I get it from taiyaki.hackclub.com! It's drawn by @Julia Do!
 - made the sound effect in https://sfxr.me/
 - music https://pixabay.com/music/cartoons-funny-playful-262598/
+
+AI Declaration:
+- I didn't Use AI in the game.
