@@ -3,10 +3,16 @@
 The Game with full of taiyaki?
 I gotta polish more ltr... 
 
-- Catch taiyaki to feed the cat!
-- Flip the taiyaki to prevent it get burnt and feed the cat!
+There're 2 mini games in total to earn taiyaki:
+- Catch falling taiyaki!
+- Flip the taiyaki to prevent it get burnt!
+
+After that, visit cat and feed the cat with taiyaki you earned!
+- Feed button will feed the cat
 - Play with the cat will make it Hungry!
-- If Hungry -> Full and Happiness -> Full the cat will be happy!
+- If Hungry -> Full and Happiness -> Full the cat will be happy! XD
+
+Enjoy! XD
 
 Credit:
 - Art: Most Of the art I get it from taiyaki.hackclub.com! It's drawn by @Julia Do!
