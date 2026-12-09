@@ -4,8 +4,8 @@ The Game with full of taiyaki?
 I gotta polish more ltr... 
 
 There're 2 mini games in total to earn taiyaki:
-- Catch falling taiyaki!
-- Flip the taiyaki to prevent it get burnt!
+- Catch falling taiyaki! (Use arrow keys to control the player!)
+- Flip the taiyaki to prevent it get burnt! (click the Flip Button to Flip the taiyaki!)
 
 After that, visit cat and feed the cat with taiyaki you earned!
 - Feed button will feed the cat
